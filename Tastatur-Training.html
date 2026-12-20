@@ -358,6 +358,8 @@ const SIZES={gross:1.15,mittel:1,klein:.85};
 const store={get(){try{return JSON.parse(localStorage.getItem('tastaturTraining.v1'))||{}}catch(e){return {}}},
   set(v){try{localStorage.setItem('tastaturTraining.v1',JSON.stringify(v))}catch(e){}}};
 let saved=store.get();saved.best=saved.best||{};
+// Level 10 (Kürzel-Profi) ist neu: der Meister rückt von Level 10 auf 11
+if(!saved.v){if(saved.best[9]!=null){saved.best[10]=saved.best[9];delete saved.best[9]}saved.v=2;store.set(saved)}
 const AUTO_OS=/Mac|iPhone|iPad/.test(navigator.platform||navigator.userAgent||'')?'mac':'win';
 let settings={size:saved.size in SIZES?saved.size:'gross',sound:saved.sound!==false,os:saved.os==='mac'||saved.os==='win'?saved.os:AUTO_OS};
 let S=null;
@@ -612,7 +614,7 @@ function formTasks(mini){
   ];
 }
 
-/* ---------- Level 9: nachgebaute Oberflächen ---------- */
+/* ---------- Level 9 und 10: nachgebaute Oberflächen ---------- */
 const TYPE={folder:'Ordner',img:'Bild',doc:'Dokument',txt:'Textdatei',music:'Musik'};
 const FI=(n,t)=>({n,t});
 function newEx(){return {path:['Dokumente'],sel:new Set(),clip:null,trash:[],ren:null,tree:{
@@ -688,7 +690,7 @@ function sysHtml(st){
 }
 const SCN={ex:{init:newEx,html:exHtml},ed:{init:newEd,html:edHtml},br:{init:newBr,html:brHtml},sys:{init:newSys,html:sysHtml}};
 
-/* Aufgaben für Level 9 (und einzelne für Level 10) */
+/* Aufgaben für Level 9 und 10 (und einzelne für Level 11) */
 const CT=(scene,title,setup,steps)=>({kind:'combo',scene,title,setup,steps});
 function exTasks(){
   const open=M('Enter','Meta+ArrowDown'),openWhy=M('Enter öffnet, was markiert ist.','Im Finder öffnest du mit cmd + ↓.');
@@ -849,13 +851,20 @@ const LEVELS=[
     'Ein Häkchen setzt du mit der <b>Leertaste</b>. In Auswahllisten wählst du '+M('mit ↑ und ↓.','so: Leertaste öffnet die Liste, mit ↑ ↓ wählen, Enter bestätigt.'),
     'Mit <b>Enter</b> schickst du das Formular ab. Rote Felder musst du verbessern.']}),
   win:'Formulare sind für dich kein Problem mehr.',perfect:'Kein einziger Fehler! Alles beim ersten Mal richtig ausgefüllt.'},
- {name:'Tastenkürzel',desc:()=>`${M('Strg','cmd')} + C, V, X, Z, A, S, F, P … dazu Kürzel für ${M('Explorer','Finder')}, Browser und ${M('Windows','den Mac')}.`,ext:true,lim:[3,8],
-  build:()=>[...sample(exTasks(),4),...sample(edTasks(),3),...sample(brTasks(),3),...sample(sysTasks(),3)],
+ {name:'Kürzel lernen',desc:()=>`${M('Strg','cmd')} + C, V, X, Z, A, S, F, P … und Kürzel für ${M('Explorer','Finder')}, Browser und ${M('Windows','den Mac')}. Das Spiel zeigt dir jedes Kürzel.`,ext:true,learn:true,lim:[2,6],
+  build:()=>[...exTasks(),...edTasks(),...brTasks(),...sysTasks()],
   intro:()=>({pic:`<div class="kpic">${comboHtml(M('Ctrl+C','Meta+C'))}<small>kopieren</small> ${comboHtml(M('Ctrl+V','Meta+V'))}<small>einfügen</small> ${comboHtml(M('Ctrl+Z','Meta+Z'))}<small>rückgängig</small></div>`,list:[
     `Halte zuerst ${kc(M('Strg','cmd ⌘'))} gedrückt, tippe dann kurz die Buchstaben-Taste und lass beide los.`,
-    'Die Aufgabe sagt dir, <b>was</b> du tun sollst. Welches Kürzel passt, weißt du selbst – bei einem Fehler zeigt dir das Spiel die Lösung.',
+    'Hier lernst du alle Kürzel kennen: Bei jeder Aufgabe steht, welche Tasten du drückst, und sie leuchten auf der Tastatur. Merk sie dir gut – in Level 10 fragt das Spiel sie ohne Hilfe ab.',
     `Manche Kürzel steuern den ganzen Computer, zum Beispiel ${kc(M('Alt','cmd ⌘'))} + ${kc(M('F4','Q'))}. Die würden das Spiel wirklich schließen! Diese klickst du mit der Maus auf der Bildschirm-Tastatur an.`,
     'Alles ist nur eine Übung – es werden keine echten Dateien verändert.']}),
+  win:'Du kennst jetzt alle wichtigen Tastenkürzel. Weiter mit dem Kürzel-Profi!',perfect:'Kein einziger Fehler! Probiere jetzt Level 10 ohne Hilfe.'},
+ {name:'Kürzel-Profi',desc:()=>'Wie Level 9, aber ohne Hilfe: Die Aufgabe nennt nur das Ziel – welches Kürzel passt?',ext:true,lim:[3,8],
+  build:()=>[...sample(exTasks(),4),...sample(edTasks(),3),...sample(brTasks(),3),...sample(sysTasks(),3)],
+  intro:()=>({pic:`<div class="kpic">${kc('?')} + ${kc('?')} <small>Welches Kürzel passt?</small></div>`,list:[
+    'Jetzt ohne Hilfe: Die Aufgabe sagt dir nur, <b>was</b> du tun sollst. Welches Kürzel passt, weißt du aus Level 9.',
+    'Bei einem Fehler zeigt dir das Spiel die Lösung.',
+    'Kürzel, die den ganzen Computer steuern, klickst du wieder mit der Maus auf der Bildschirm-Tastatur an.']}),
   win:'Du arbeitest jetzt wie ein Profi mit Tastenkürzeln.',perfect:'Kein einziger Fehler! Du kennst alle Kürzel.'},
  {name:'Tastatur-Meister',desc:()=>'Alles gemischt – und die Zeit läuft!',ext:true,timed:true,lim:[3,8],
   build:masterTasks,
@@ -1190,15 +1199,16 @@ H.form={
   }
 };
 
-/* Level 9: Tastenkürzel in nachgebauten Oberflächen */
+/* Level 9 und 10: Tastenkürzel in nachgebauten Oberflächen */
 const MODOF={ControlLeft:'Ctrl',ControlRight:'Ctrl',MetaLeft:'Meta',MetaRight:'Meta',AltLeft:'Alt',ShiftLeft:'Shift',ShiftRight:'Shift'};
 H.combo={
-  start(t){S.si=0;S.sc=S.scenes[t.scene]||(S.scenes[t.scene]=SCN[t.scene].init());if(t.setup)t.setup(S.sc);S.reveal=false;$('area').className='scene';this.render()},
+  start(t){S.si=0;S.sc=S.scenes[t.scene]||(S.scenes[t.scene]=SCN[t.scene].init());if(t.setup)t.setup(S.sc);S.reveal=!!S.L.learn;$('area').className='scene';this.render()},
   frac(){return S.si/S.t.steps.length},
   step(){return S.t.steps[Math.min(S.si,S.t.steps.length-1)]},
   render(){
     const t=S.t,st=this.step(),n=t.steps.length,live=S.si<n;
-    $('area').innerHTML=taskHead(esc(t.title),n>1?st.p||'':'',n,S.si)+`<div class="stage">${SCN[t.scene].html(S.sc,live?st:null)}</div>`
+    const learn=S.L.learn&&live&&st.c?`<div class="tp">So geht's: ${st.c.map(comboHtml).join(' oder ')}${st.why?' – '+esc(st.why):''}</div>`:'';
+    $('area').innerHTML=taskHead(esc(t.title),n>1?st.p||'':'',n,S.si).replace(/<\/div>$/,learn+'</div>')+`<div class="stage">${SCN[t.scene].html(S.sc,live?st:null)}</div>`
       +(live&&st.click?`<div class="clickw">🖱 Klicke die Tasten mit der Maus auf der Bildschirm-Tastatur an: erst die Halte-Taste(n), dann die letzte. Echt gedrückt würde dieses Kürzel den Computer steuern.</div>`:'')+msgLine();
     $('kbd').classList.toggle('clickable',!!(live&&st.click));
     for(const el of $('kbd').querySelectorAll('.held'))el.classList.remove('held');
@@ -1212,7 +1222,7 @@ H.combo={
   },
   ok(){
     const t=S.t,st=this.step();S.ok++;sHit();if(st.fx)st.fx(S.sc);
-    S.msg=st.ok||'Richtig!';S.cls='good';S.reveal=false;S.held.clear();S.heldCodes.clear();S.si++;
+    S.msg=st.ok||'Richtig!';S.cls='good';S.reveal=!!S.L.learn;S.held.clear();S.heldCodes.clear();S.si++;
     this.render();
     if(S.si>=t.steps.length)nextTask(1500);
   },
