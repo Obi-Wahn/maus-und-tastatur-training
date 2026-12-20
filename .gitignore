@@ -1,0 +1,30 @@
+# Systemdateien
+.DS_Store
+._*
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*~
+
+# Editoren und IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*.sublime-project
+*.sublime-workspace
+
+# Werkzeuge zum Testen
+node_modules/
+npm-debug.log*
+package-lock.json
+test-results/
+playwright-report/
+screenshots/
+*.log
+
+# Temporäre Dateien
+*.tmp
+*.bak
+.env
