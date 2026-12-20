@@ -7,6 +7,7 @@
 | `index.html` | Startseite: hier wählt man das Training aus |
 | `Maus-Training.html` | Maus-Training |
 | `Tastatur-Training.html` | Tastatur-Training |
+| `Maus-und-Tastatur-Training.html` | Maus- und Tastatur-Training (beides kombiniert) |
 
 Jedes Training hat im Menü oben den Link „← Alle Trainings“ zurück zur Startseite. Wer nur eine einzelne Datei weitergibt, kann sie trotzdem ganz normal benutzen.
 
@@ -52,3 +53,22 @@ Eine Bildschirm-Tastatur ist nach Fingern eingefärbt und zeigt die gesuchte Tas
 Alles steckt in einer Datei: `Tastatur-Training.html` im Browser öffnen, fertig. Kein Server, keine Installation, kein Internet nötig. Geübt wird mit dem deutschen Tastatur-Layout (QWERTZ).
 
 Im Menü zeigt „Dein Fortschritt“ die geschafften Level und Sterne. Der Fortschritt wird nur im Browser des jeweiligen Computers gespeichert und lässt sich dort löschen.
+
+## Maus- und Tastatur-Training
+
+Das dritte Training verbindet beides, so wie man den Computer im Alltag benutzt: mit der Maus zeigen und klicken, mit der Tastatur schreiben. Es passt am besten, wenn Maus- und Tastatur-Training schon gut klappen. Zehn Level, bis zu drei Sterne pro Level, einstellbare Schriftgröße, Ton und der Schalter „Computer: Windows | Mac“ wie im Tastatur-Training.
+
+1. **Erst klicken, dann tippen** – in Chat, Notizen, Online-Shop und Lern-App ein Feld anklicken und hineinschreiben. Wer ohne Klick tippt oder im falschen Feld landet, bekommt erklärt, dass der Text immer dort erscheint, wo der Cursor blinkt.
+2. **Cursor setzen und korrigieren** – in einem Textprogramm genau an einen Tippfehler klicken, löschen und richtig schreiben. Ein Zettel zeigt, wie der Text richtig heißt.
+3. **Text markieren** – ein Wort per Doppelklick, mehrere Wörter durch Ziehen oder alles mit Strg + A markieren, dann überschreiben oder löschen.
+4. **Kopieren und Einfügen** – Gutscheincode, Telefonnummer, Adresse oder einen Satz aus einer E-Mail markieren, mit Strg + C kopieren, ins Ziel-Feld klicken und mit Strg + V einfügen. Zum Schluss dasselbe über das Rechtsklick-Menü. Abtippen zählt nicht.
+5. **Formulare mit Maus und Tastatur** – Textfelder anklicken und ausfüllen, Auswahlkreise, Häkchen und Auswahllisten mit der Maus wählen, mit Tab als Abkürzung.
+6. **Im Browser** – in die Adresszeile klicken und eine Adresse eintippen, Links anklicken, über eine Suchseite suchen und das passende Ergebnis öffnen, zurückgehen, die Seite mit Strg + Mausrad vergrößern und mit Strg + F ein Wort auf einer langen Seite finden.
+7. **Dateien und Ordner** – im nachgebauten Explorer (Finder) Ordner per Doppelklick öffnen, per Rechtsklick umbenennen und einen neuen Ordner anlegen, mit F2 umbenennen, eine Datei kopieren und in einen anderen Ordner einfügen, löschen und über das Suchfeld finden.
+8. **Mehrere Dateien auswählen** – mit Strg + Klick einzelne Bilder, mit Umschalt + Klick einen ganzen Bereich und mit Strg + A alles markieren, dann gemeinsam in einen Ordner ziehen, löschen oder kopieren.
+9. **Eine E-Mail schreiben** – „Neue E-Mail“ anklicken, Empfänger, Betreff und Text eintippen, einen Anhang aus dem Fenster „Dateien“ hineinziehen und senden. Dazu einmal auf eine E-Mail antworten.
+10. **Maus- und Tastatur-Meister** – alles gemischt, ohne Tipps vorab und mit einer Zeituhr für jede Aufgabe.
+
+Die ersten Aufgaben eines Levels sind Übungen mit Tipp: Das Gesuchte blinkt orange, und Fehler zählen noch nicht. Danach nennt die Aufgabe nur das Ziel. Bei einem Fehler erklärt das Spiel den richtigen Weg und zeigt den Tipp. Im Mac-Modus heißen die Tasten cmd ⌘ statt Strg, gelöscht wird mit cmd + ⌫ und umbenannt mit Enter.
+
+Alles steckt in einer Datei: `Maus-und-Tastatur-Training.html` im Browser öffnen, fertig. Der Fortschritt wird nur im Browser des jeweiligen Computers gespeichert und lässt sich dort löschen.
