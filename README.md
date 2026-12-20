@@ -33,7 +33,7 @@ Im Menü zeigt „Dein Fortschritt“, wie viele Level und Sterne geschafft sind
 
 Ein Übungsspiel für Tastatur-Anfänger: Buchstaben auf der Tastatur finden, Groß- und Kleinschreibung, Satzzeichen, Leertaste, Enter und Löschen, Internet-Adressen und IP-Adressen, Formulare sowie die wichtigsten Tastenkürzel. Mehrere Level, bis zu drei Sterne pro Level, einstellbare Schriftgröße und Ton.
 
-Das Spiel ist das Gegenstück zum Maus-Training und nutzt dasselbe Aussehen und denselben Aufbau. Alle zehn Level sind spielbar:
+Das Spiel ist das Gegenstück zum Maus-Training und nutzt dasselbe Aussehen und denselben Aufbau. Alle elf Level sind spielbar:
 
 1. **Grundstellung** – Finger auf A S D F und J K L Ö, einzelne Tasten der mittleren Reihe und kurze Wörter.
 2. **Alle Buchstaben** – obere und untere Reihe, Ä, Ö, Ü und ß, dann Wörter.
@@ -43,12 +43,13 @@ Das Spiel ist das Gegenstück zum Maus-Training und nutzt dasselbe Aussehen und 
 6. **Zeichen fürs Internet** – @ / : _ . - # €, Adress-Bausteine und E-Mail-Adressen.
 7. **Adressen eingeben** – ein nachgebauter Browser: mit Strg + L in die Adresszeile, Internet-Adressen und IP-Adressen (auch mit Port) eintippen und mit Enter öffnen.
 8. **Formulare ausfüllen** – drei nachgebaute Formulare (Büchereiausweis, Lern-App-Konto, Kontakt) mit Tab, Umschalt + Tab, Häkchen per Leertaste, Auswahllisten, Passwort und Absenden mit Enter. Die Angaben stehen auf einem Zettel daneben.
-9. **Tastenkürzel** – geführte Aufgaben in nachgebauten Oberflächen, wie im Maus-Training: im Explorer kopieren, ausschneiden, einfügen, löschen, rückgängig, wiederholen, umbenennen, neuer Ordner; im Textprogramm speichern, drucken, suchen, alles markieren; im Browser vergrößern, neu laden, suchen, Tabs; dazu Fenster wechseln, Explorer öffnen, Desktop zeigen, sperren, schließen und Bildschirmfoto. Die Aufgabe nennt nur das Ziel, bei einem Fehler zeigt das Spiel die Lösung. Kürzel, die Windows oder der Browser selbst abfangen würden (zum Beispiel Alt + F4 oder Strg + W), werden mit der Maus auf der Bildschirm-Tastatur angeklickt, damit das Spiel nicht wirklich geschlossen wird.
-10. **Tastatur-Meister** – alles gemischt, mit einer Zeituhr für jede Aufgabe.
+9. **Kürzel lernen** – geführte Aufgaben in nachgebauten Oberflächen, wie im Maus-Training: im Explorer kopieren, ausschneiden, einfügen, löschen, rückgängig, wiederholen, umbenennen, neuer Ordner; im Textprogramm speichern, drucken, suchen, alles markieren; im Browser vergrößern, neu laden, suchen, Tabs; dazu Fenster wechseln, Explorer öffnen, Desktop zeigen, sperren, schließen und Bildschirmfoto. Hier kommen alle Aufgaben einmal dran, und bei jeder steht, welche Tasten man drückt; sie leuchten auch auf der Bildschirm-Tastatur. Kürzel, die Windows oder der Browser selbst abfangen würden (zum Beispiel Alt + F4 oder Strg + W), werden mit der Maus auf der Bildschirm-Tastatur angeklickt, damit das Spiel nicht wirklich geschlossen wird.
+10. **Kürzel-Profi** – dieselben Oberflächen, aber ohne Hilfe: 13 zufällige Aufgaben nennen nur das Ziel, bei einem Fehler zeigt das Spiel die Lösung.
+11. **Tastatur-Meister** – alles gemischt, mit einer Zeituhr für jede Aufgabe.
 
 Eine Bildschirm-Tastatur ist nach Fingern eingefärbt und zeigt die gesuchte Taste, bei Kombinationen auch Umschalt, AltGr oder Strg. Bei einem Fehler erklärt das Spiel, was richtig gewesen wäre.
 
-**Windows oder Mac:** In den Einstellungen gibt es einen Schalter „Computer: Windows | Mac“. Beim ersten Start ist er passend zum Computer vorgewählt. Im Mac-Modus zeigt die Bildschirm-Tastatur cmd, option und ctrl, Sonderzeichen werden mit option erklärt (zum Beispiel @ = option + L), und Level 9 übt die Mac-Kürzel im Finder (zum Beispiel cmd + C, dann cmd + option + V zum Verschieben).
+**Windows oder Mac:** In den Einstellungen gibt es einen Schalter „Computer: Windows | Mac“. Beim ersten Start ist er passend zum Computer vorgewählt. Im Mac-Modus zeigt die Bildschirm-Tastatur cmd, option und ctrl, Sonderzeichen werden mit option erklärt (zum Beispiel @ = option + L), und Level 9 und 10 üben die Mac-Kürzel im Finder (zum Beispiel cmd + C, dann cmd + option + V zum Verschieben).
 
 Alles steckt in einer Datei: `Tastatur-Training.html` im Browser öffnen, fertig. Kein Server, keine Installation, kein Internet nötig. Geübt wird mit dem deutschen Tastatur-Layout (QWERTZ).
 
